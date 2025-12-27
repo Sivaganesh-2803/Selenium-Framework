@@ -35,11 +35,10 @@ public class NewBaseTest {
 		CommonMethods.setDriver(driver);
 		driver.manage().window().maximize();
 		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(30));
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		driver.get(URL);
 	}
 
-	//@AfterClass
+	@AfterClass
 	public void tearDown() {
 		if (driver != null) {
 			driver.quit();
